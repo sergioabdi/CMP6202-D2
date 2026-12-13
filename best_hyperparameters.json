@@ -1,0 +1,20 @@
+{
+  "selected_model": "Random forest",
+  "selection_metric": "mean 5-fold stratified cross-validation F1",
+  "best_parameters": {
+    "Logistic regression": {
+      "model__C": 10,
+      "model__class_weight": "balanced"
+    },
+    "Decision tree": {
+      "model__class_weight": "balanced",
+      "model__max_depth": 6,
+      "model__min_samples_leaf": 10
+    },
+    "Random forest": {
+      "model__class_weight": "balanced",
+      "model__max_depth": null,
+      "model__min_samples_leaf": 5
+    }
+  }
+}
